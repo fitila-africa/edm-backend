@@ -3,4 +3,5 @@ migrations
 *.sqlite3
 Pipfile
 *.vscode
-.env
+config.bat
+node_modules
